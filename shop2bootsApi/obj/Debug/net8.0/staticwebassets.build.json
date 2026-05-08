@@ -1,0 +1,1052 @@
+{
+  "Version": 1,
+  "Hash": "ff4tZj4k4b8f//lO/xDsHwZ12WSmCiSyVvDNaXokYBM=",
+  "Source": "shop2bootsApi",
+  "BasePath": "_content/shop2bootsApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "shop2bootsApi\\wwwroot",
+      "Source": "shop2bootsApi",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\1.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vq5gkucpwp",
+      "Integrity": "6bLXV68p30nv6dqUr1e34YYPl1+OAmqZX6nJKyCqiYA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\1.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\10.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/10#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wqzacl9xji",
+      "Integrity": "eKNjTHhaI89VfQp4whXKbbDbyd9BKcG5UQ+9wEKDhnI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\10.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\2.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4uh83s1bm4",
+      "Integrity": "tFChy8bxQrGV/kSKLXy54mp2Yi+wP2fp8dvOPe+hqs4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\2.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\3.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4ec8grlh4s",
+      "Integrity": "RCMu8+jiMTjj58eplzjs0RvuplInSDTpT+qyy4thago=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\3.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\4.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "flt9j4wtsu",
+      "Integrity": "7T4kpqSkSjS3QWFSGqmjgWKyQ6ofHcW+m+ddaKZxOX0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\4.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\5.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9ew62rkw9t",
+      "Integrity": "gbfJPqbz+61KUcsjMMTWHcahMd4Urtfb9/ERAp6a9hc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\5.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\6.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/6#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nwwhlb7qho",
+      "Integrity": "1/FIER3/syQvBqVpPi2X4ysbCA1wSeHH31aadTmUAaM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\6.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\7.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mbxzl0a19b",
+      "Integrity": "cqi9X1GcMNZAogXgGNsWLivCuPUe8jBYGBUaJ2nQ0do=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\7.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\8.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/8#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fniba980ym",
+      "Integrity": "K8H6svovh2pVFw5AenPI8QXyys02g94CuKERY4LI6Kw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\8.jpg"
+    },
+    {
+      "Identity": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\9.jpg",
+      "SourceId": "shop2bootsApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\",
+      "BasePath": "_content/shop2bootsApi",
+      "RelativePath": "images/9#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9j3mbxpvnf",
+      "Integrity": "ZRrOTkMtQxxyo3xSiqOiF9C70drDVfvKlLnQAIPc6No=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\9.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/1.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84670"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6bLXV68p30nv6dqUr1e34YYPl1+OAmqZX6nJKyCqiYA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6bLXV68p30nv6dqUr1e34YYPl1+OAmqZX6nJKyCqiYA="
+        }
+      ]
+    },
+    {
+      "Route": "images/1.vq5gkucpwp.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84670"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6bLXV68p30nv6dqUr1e34YYPl1+OAmqZX6nJKyCqiYA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vq5gkucpwp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6bLXV68p30nv6dqUr1e34YYPl1+OAmqZX6nJKyCqiYA="
+        }
+      ]
+    },
+    {
+      "Route": "images/10.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\10.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84570"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eKNjTHhaI89VfQp4whXKbbDbyd9BKcG5UQ+9wEKDhnI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eKNjTHhaI89VfQp4whXKbbDbyd9BKcG5UQ+9wEKDhnI="
+        }
+      ]
+    },
+    {
+      "Route": "images/10.wqzacl9xji.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\10.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84570"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eKNjTHhaI89VfQp4whXKbbDbyd9BKcG5UQ+9wEKDhnI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wqzacl9xji"
+        },
+        {
+          "Name": "label",
+          "Value": "images/10.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eKNjTHhaI89VfQp4whXKbbDbyd9BKcG5UQ+9wEKDhnI="
+        }
+      ]
+    },
+    {
+      "Route": "images/2.4uh83s1bm4.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tFChy8bxQrGV/kSKLXy54mp2Yi+wP2fp8dvOPe+hqs4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4uh83s1bm4"
+        },
+        {
+          "Name": "label",
+          "Value": "images/2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tFChy8bxQrGV/kSKLXy54mp2Yi+wP2fp8dvOPe+hqs4="
+        }
+      ]
+    },
+    {
+      "Route": "images/2.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tFChy8bxQrGV/kSKLXy54mp2Yi+wP2fp8dvOPe+hqs4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tFChy8bxQrGV/kSKLXy54mp2Yi+wP2fp8dvOPe+hqs4="
+        }
+      ]
+    },
+    {
+      "Route": "images/3.4ec8grlh4s.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "93102"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCMu8+jiMTjj58eplzjs0RvuplInSDTpT+qyy4thago=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4ec8grlh4s"
+        },
+        {
+          "Name": "label",
+          "Value": "images/3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCMu8+jiMTjj58eplzjs0RvuplInSDTpT+qyy4thago="
+        }
+      ]
+    },
+    {
+      "Route": "images/3.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "93102"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCMu8+jiMTjj58eplzjs0RvuplInSDTpT+qyy4thago=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCMu8+jiMTjj58eplzjs0RvuplInSDTpT+qyy4thago="
+        }
+      ]
+    },
+    {
+      "Route": "images/4.flt9j4wtsu.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7T4kpqSkSjS3QWFSGqmjgWKyQ6ofHcW+m+ddaKZxOX0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 09:59:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "flt9j4wtsu"
+        },
+        {
+          "Name": "label",
+          "Value": "images/4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7T4kpqSkSjS3QWFSGqmjgWKyQ6ofHcW+m+ddaKZxOX0="
+        }
+      ]
+    },
+    {
+      "Route": "images/4.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7T4kpqSkSjS3QWFSGqmjgWKyQ6ofHcW+m+ddaKZxOX0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 09:59:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7T4kpqSkSjS3QWFSGqmjgWKyQ6ofHcW+m+ddaKZxOX0="
+        }
+      ]
+    },
+    {
+      "Route": "images/5.9ew62rkw9t.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48093"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gbfJPqbz+61KUcsjMMTWHcahMd4Urtfb9/ERAp6a9hc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9ew62rkw9t"
+        },
+        {
+          "Name": "label",
+          "Value": "images/5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gbfJPqbz+61KUcsjMMTWHcahMd4Urtfb9/ERAp6a9hc="
+        }
+      ]
+    },
+    {
+      "Route": "images/5.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48093"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gbfJPqbz+61KUcsjMMTWHcahMd4Urtfb9/ERAp6a9hc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gbfJPqbz+61KUcsjMMTWHcahMd4Urtfb9/ERAp6a9hc="
+        }
+      ]
+    },
+    {
+      "Route": "images/6.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "59703"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/FIER3/syQvBqVpPi2X4ysbCA1wSeHH31aadTmUAaM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/FIER3/syQvBqVpPi2X4ysbCA1wSeHH31aadTmUAaM="
+        }
+      ]
+    },
+    {
+      "Route": "images/6.nwwhlb7qho.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "59703"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/FIER3/syQvBqVpPi2X4ysbCA1wSeHH31aadTmUAaM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nwwhlb7qho"
+        },
+        {
+          "Name": "label",
+          "Value": "images/6.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/FIER3/syQvBqVpPi2X4ysbCA1wSeHH31aadTmUAaM="
+        }
+      ]
+    },
+    {
+      "Route": "images/7.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "74174"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cqi9X1GcMNZAogXgGNsWLivCuPUe8jBYGBUaJ2nQ0do=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cqi9X1GcMNZAogXgGNsWLivCuPUe8jBYGBUaJ2nQ0do="
+        }
+      ]
+    },
+    {
+      "Route": "images/7.mbxzl0a19b.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "74174"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cqi9X1GcMNZAogXgGNsWLivCuPUe8jBYGBUaJ2nQ0do=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mbxzl0a19b"
+        },
+        {
+          "Name": "label",
+          "Value": "images/7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cqi9X1GcMNZAogXgGNsWLivCuPUe8jBYGBUaJ2nQ0do="
+        }
+      ]
+    },
+    {
+      "Route": "images/8.fniba980ym.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\8.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "57007"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"K8H6svovh2pVFw5AenPI8QXyys02g94CuKERY4LI6Kw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fniba980ym"
+        },
+        {
+          "Name": "label",
+          "Value": "images/8.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-K8H6svovh2pVFw5AenPI8QXyys02g94CuKERY4LI6Kw="
+        }
+      ]
+    },
+    {
+      "Route": "images/8.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\8.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "57007"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"K8H6svovh2pVFw5AenPI8QXyys02g94CuKERY4LI6Kw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-K8H6svovh2pVFw5AenPI8QXyys02g94CuKERY4LI6Kw="
+        }
+      ]
+    },
+    {
+      "Route": "images/9.9j3mbxpvnf.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\9.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZRrOTkMtQxxyo3xSiqOiF9C70drDVfvKlLnQAIPc6No=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9j3mbxpvnf"
+        },
+        {
+          "Name": "label",
+          "Value": "images/9.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZRrOTkMtQxxyo3xSiqOiF9C70drDVfvKlLnQAIPc6No="
+        }
+      ]
+    },
+    {
+      "Route": "images/9.jpg",
+      "AssetFile": "D:\\pythonn\\c_sharp\\shop2bootsApi\\shop2bootsApi\\wwwroot\\images\\9.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZRrOTkMtQxxyo3xSiqOiF9C70drDVfvKlLnQAIPc6No=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Feb 2023 10:00:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZRrOTkMtQxxyo3xSiqOiF9C70drDVfvKlLnQAIPc6No="
+        }
+      ]
+    }
+  ]
+}

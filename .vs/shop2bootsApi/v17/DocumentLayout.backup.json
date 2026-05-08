@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\BootsCompanyContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\BootsCompanyContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\Supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\SuppliersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\SuppliersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductNamesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\ProductNamesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\MakersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\MakersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Maker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\Maker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\CategoryGood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\CategoryGood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\RolesEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\Models\\RolesEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\shop2bootsApi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:shop2bootsApi\\shop2bootsApi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAowKwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:37:37.855Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\OrdersController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T12:01:19.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BootsCompanyContext.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\BootsCompanyContext.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\BootsCompanyContext.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\BootsCompanyContext.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\BootsCompanyContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:31:56.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Program.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Program.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Program.cs",
+              "RelativeToolTip": "shop2bootsApi\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:21:04.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\Supplier.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Supplier.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:33:12.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\SuppliersController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\SuppliersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvx8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:45:24.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductNamesController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductNamesController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\ProductNamesController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\ProductNamesController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\ProductNamesController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:46:37.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\UsersController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:51:52.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\Order.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Order.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\Order.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T17:59:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MakersController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\MakersController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\MakersController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\MakersController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\MakersController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:45:57.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Controllers\\CategoriesController.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "shop2bootsApi\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:46:19.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\Product.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Product.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:45:07.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Maker.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Maker.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\Maker.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\Maker.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\Maker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:35:55.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryGood.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\CategoryGood.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\CategoryGood.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\CategoryGood.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\CategoryGood.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:32:56.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RolesEmployee.cs",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\RolesEmployee.cs",
+              "RelativeDocumentMoniker": "shop2bootsApi\\Models\\RolesEmployee.cs",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\Models\\RolesEmployee.cs",
+              "RelativeToolTip": "shop2bootsApi\\Models\\RolesEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:32:42.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\appsettings.json",
+              "RelativeDocumentMoniker": "shop2bootsApi\\appsettings.json",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\appsettings.json",
+              "RelativeToolTip": "shop2bootsApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T12:21:52.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "shop2bootsApi.http",
+              "DocumentMoniker": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\shop2bootsApi.http",
+              "RelativeDocumentMoniker": "shop2bootsApi\\shop2bootsApi.http",
+              "ToolTip": "S:\\mappp\\drive-download-20260508T093933Z-3-001\\shop2bootsApi\\shop2bootsApi\\shop2bootsApi.http",
+              "RelativeToolTip": "shop2bootsApi\\shop2bootsApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-03T12:21:47.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
